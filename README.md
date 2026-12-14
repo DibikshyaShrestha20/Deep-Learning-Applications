@@ -2,7 +2,7 @@
 
 This repository has my notebooks for three deep learning projects on satellite imagery: building detection, landslide detection and flood segmentation. All three are image segmentation tasks built with TensorFlow / Keras.
 
-I wrote this code while taking the Udemy course [Deep Learning Application for Earth Observation](https://www.udemy.com/course/deep-learning-application-for-earth-observation/) by Tek Kshetri (completed December 2026, [certificate](https://ude.my/UC-505c6d3a-1d97-43b5-93e5-c399bef59bed)).
+I wrote this code while taking the Udemy course [Deep Learning Application for Earth Observation](https://www.udemy.com/course/deep-learning-application-for-earth-observation/) by Tek Kshetri.
 
 ## Projects
 
