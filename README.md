@@ -60,18 +60,6 @@ Results on the test set:
 |----------|----------|-----------|--------|------|
 | 0.851 | 0.747 | 0.913 | 0.656 | 0.747 |
 
-
-## Repository Structure
-
-```
-Deep-Learning-Applications/
-├── BuildingDetection.ipynb
-├── Landslide_inventory_Detection_using_SAR.ipynb
-├── Flood-Segmentation/
-│   └── flood_segmentation_v2_keras_tuner_vscode.ipynb
-└── README.md
-```
-
 ## Requirements
 
 - Python 3
