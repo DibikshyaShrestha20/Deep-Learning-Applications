@@ -75,16 +75,6 @@ Results on the test set:
 pip install tensorflow numpy pandas matplotlib pillow opencv-python scikit-learn rasterio segmentation-models keras-tuner focal-loss
 ```
 
-## How to Run
-
-1. Open a notebook in Google Colab using its link above, or clone the repository:
-
-   ```bash
-   git clone https://github.com/DibikshyaShrestha20/Deep-Learning-Applications.git
-   ```
-
-2. The datasets are not included in this repository. The building and landslide notebooks read data from Google Drive, so put the data in your Drive and change the paths in the notebook.
-3. Run the cells from top to bottom. A GPU is recommended (in Colab: Runtime > Change runtime type > GPU).
 
 ## Acknowledgement
 
