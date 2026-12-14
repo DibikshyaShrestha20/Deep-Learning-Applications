@@ -71,9 +71,6 @@ Results on the test set:
 - segmentation-models (landslide notebook)
 - keras-tuner, focal-loss (flood notebook)
 
-```bash
-pip install tensorflow numpy pandas matplotlib pillow opencv-python scikit-learn rasterio segmentation-models keras-tuner focal-loss
-```
 
 
 ## Acknowledgement
